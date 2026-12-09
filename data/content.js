@@ -56,7 +56,7 @@ window.ELAW.content = {
   ],
 
   why: [
-    { big: "15+",        unit: "Years",  text: "Across video production, AI, content and games" },
+    { big: "15+",        unit: "Years",  text: "Across video & music production, AI and content" },
     { big: "AI",         unit: "First",  text: "Modern creative workflows" },
     { big: "3D",         unit: "+ Motion", text: "High-impact visual production" },
     { big: "Tech",       unit: "Native", text: "Interactive digital experiences" }
